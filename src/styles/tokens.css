@@ -1,0 +1,54 @@
+/* Zoryflix design tokens: light lilac page, deep violet main, amber accent, 10-16px corners */
+:root {
+  --bg: #f6f2fc;
+  --bg-2: #ece6f8;
+  --bg-3: #e4dcf4;
+  --panel: #ffffff;
+  --panel-2: #fbf9ff;
+  --surface: rgba(255, 255, 255, 0.8);
+  --surface-2: rgba(255, 255, 255, 0.9);
+  --border: rgba(70, 45, 130, 0.14);
+  --border-strong: rgba(70, 45, 130, 0.28);
+
+  --text: #231a3a;
+  --text-2: #3d3258;
+  --muted: #62587d;
+
+  --c1: #5b2db5;
+  --c1-deep: #46228f;
+  --c2: #f0a20e;
+  --c3: #5b2db5;
+  --c3-soft: #46228f;
+  --ink: #231a3a;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #b42318;
+  --warn: #b45309;
+
+  --grad: #5b2db5;
+  --grad-warm: #f0a20e;
+  --grad-text: linear-gradient(#5b2db5, #5b2db5);
+  --shadow: 0 8px 24px -16px rgba(40, 20, 80, 0.25);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(40, 20, 80, 0.3);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r: 12px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: light;
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64">
+  <g>
+  <rect width="64" height="64" rx="16" fill="#5b2db5"/>
+  <path d="M18 20h28v7L28 40h18v6H18v-7l18-13H18z" fill="#fff"/>
+  <path d="M43 11l9 5.5-9 5.5z" fill="#f0a20e"/></g>
+  <text x="76" y="43" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#231a3a">Zory<tspan fill="#f0a20e">flix</tspan></text>
+</svg>

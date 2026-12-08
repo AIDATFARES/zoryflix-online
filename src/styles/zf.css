@@ -1,0 +1,76 @@
+/* =====================================================================
+   Zoryflix: light lilac layer. Solid violet + amber, soft white cards,
+   dark photo hero, deep-violet footer and call-to-action band.
+   ===================================================================== */
+body { background: var(--bg); color: var(--text); }
+h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.01em; }
+.section--alt { background: var(--bg-2); border-block: 1px solid var(--border); }
+.page-hero { background: var(--bg-2); border-bottom: 1px solid var(--border); }
+.specs { background: var(--bg-2); }
+.card, .promise, .step, .device-card, .post-card, .faq-item, .step-list li, .mini-steps li, .jump__item { box-shadow: 0 1px 0 rgba(70, 45, 130, 0.05), 0 10px 24px -20px rgba(40, 20, 80, 0.35); }
+.plan-card { border-top: 4px solid var(--c2); box-shadow: 0 14px 30px -24px rgba(40, 20, 80, 0.5); }
+.plan-card--star { border: 2px solid var(--c1); border-top: 4px solid var(--c1); background: #fff; }
+.plan-card__save { background: rgba(240, 162, 14, 0.16); color: #7a4a00; }
+.plan-card__badge { background: var(--c2); color: #231a3a; }
+.btn--primary { background: var(--c1); color: #fff; }
+.btn--primary:hover { background: var(--c1-deep); }
+.btn--warm { background: var(--c2); color: #231a3a; }
+.btn--secondary { --btn-bd: var(--c1); --btn-fg: var(--c1); }
+.tag--warm { background: var(--c2); border-color: var(--c2); color: #231a3a; }
+.chip[aria-pressed='true'], .chip[aria-selected='true'], .chip--active { background: var(--c1); color: #fff; }
+.seg button[aria-checked='true'] { color: #fff; background: var(--c1); }
+.eyebrow { color: var(--c1); }
+.step__n { color: var(--c2); }
+.faq-item.is-open .faq-q__icon, .step-list li::before, .jump__n, .mini-steps__n, .builder__label span, .order-step__head .step__n { background: var(--c1); color: #fff; }
+.mi-logo__sub { background: var(--c2); color: #231a3a; }
+.strip__tag { background: rgba(35, 26, 58, 0.88); color: #fff; }
+.strip__media { background: #1b1230; }
+.lightbox::backdrop { background: rgba(20, 12, 40, 0.9); }
+.gallery-cta, .resell-teaser, .builder__ticket { background: #fff; }
+.gallery-cta { border-left: 4px solid var(--c2); }
+.site-header, .site-header.is-scrolled { background: rgba(246, 242, 252, 0.96); }
+.site-header.menu-open { background: #f6f2fc; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.mobile-menu { background: #f6f2fc; }
+input, select, textarea { background: #fff; color: var(--text); }
+
+/* Hero on photo: keep it dark, light text */
+.lu-hero { --text: #fff; --text-2: #f1ecfb; --muted: #d8cef0; background: #1b1230; }
+.lu-hero__shade { background: linear-gradient(180deg, rgba(27, 18, 48, 0.78), rgba(27, 18, 48, 0.66)); }
+.lu-hero .lead { color: #f4effc; }
+.lu-hero .lead a { color: #ffd27a; }
+.lu-hero .mi-hero__pill { background: rgba(27, 18, 48, 0.75); border-color: rgba(255, 255, 255, 0.35); color: #fff; }
+.lu-hero .mi-hero__pill b { color: #ffd27a; }
+.lu-hero .btn--outline, .lu-hero .btn--wa, .lu-hero .btn--secondary { background: rgba(27, 18, 48, 0.55); color: #fff; --btn-fg: #fff; --btn-bd: rgba(255, 255, 255, 0.6); border-color: rgba(255, 255, 255, 0.6); }
+.lu-hero .btn--primary { background: var(--c2); color: #231a3a; --btn-fg: #231a3a; }
+.lu-hero .btn--primary:hover { background: #ffb938; }
+.lu-hero .btn--primary svg { color: #231a3a; }
+.lu-hero__img { object-position: 50% 45%; }
+
+/* Call-to-action band and footer: deep violet, light text */
+.cta-band { --text: #fff; --text-2: #eae3f8; --muted: #cfc4ea; --c3: #ffd27a; background: #2b1a5c; border: 0; }
+.cta-band::before { display: none; }
+.cta-band h2 { color: #fff; }
+.cta-band .btn--primary { background: var(--c2); color: #231a3a; --btn-fg: #231a3a; }
+.cta-band .btn--primary svg { color: #231a3a; }
+.cta-band .btn--outline, .cta-band .btn--secondary { color: #fff; --btn-fg: #fff; --btn-bd: rgba(255, 255, 255, 0.55); border-color: rgba(255, 255, 255, 0.55); background: transparent; }
+.site-footer { --text: #f3eefc; --text-2: #d9cfef; --muted: #b8abd8; --border: rgba(255, 255, 255, 0.16); --border-strong: rgba(255, 255, 255, 0.28); --c3: #ffd27a; --panel: #34216f; background: #1f1342; border-top: 0; color: #d9cfef; }
+.site-footer .mi-logo__name { color: #fff; }
+.site-footer .footer-col a:hover { color: #ffd27a; }
+.site-footer .footer-col__title { color: #ffd27a; }
+.site-footer .btn--outline { color: #fff; --btn-fg: #fff; --btn-bd: rgba(255, 255, 255, 0.5); }
+.site-footer .btn--primary { background: var(--c2); color: #231a3a; --btn-fg: #231a3a; }
+
+/* Contrast fixes for the light theme */
+.btn--wa-outline { --btn-bd: rgba(11, 107, 51, 0.55); --btn-bg: #fff; --btn-fg: #0b5f2d; animation: none; }
+.btn--wa-outline:hover { --btn-bg: #e9f8ef; --btn-bd: #0b6b33; }
+.btn--wa, .btn--wa-outline { animation: none; }
+.btn--wa::after, .btn--wa-outline::after, .btn--primary::after { display: none; }
+.lu-hero .btn--wa-outline, .cta-band .btn--wa-outline, .site-footer .btn--wa-outline { --btn-fg: #eafff1; --btn-bd: rgba(255, 255, 255, 0.6); --btn-bg: rgba(27, 18, 48, 0.55); }
+.specs__list strong, .stat-tiles strong { color: var(--c1); }
+.plan-card__kind, .footer-col__title { color: #8a5700; }
+.site-footer .footer-col__title { color: #ffd27a; }
+.lu-hero .mi-hero__pill { background: #2a1c4d; }
+.site-footer p a, .site-footer .footer-brand a { color: #ffd27a; }
+.cta-band p a, .cta-band a:not(.btn) { color: #ffd27a; }
+.skip-link { background: #fff; color: #231a3a; }
+.lu-hero .mi-hero__pill b { color: #231a3a; }
